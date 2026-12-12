@@ -121,8 +121,8 @@ Full version: `docs/rollback_plan.md`. Summary:
 * Python 3.13, exact package versions in `requirements*.txt`. Seeds are fixed, and torch runs in deterministic mode on CPU.
   Two full runs produced identical `results/stage1.json` and `results/stage2_runs.csv`.
 * No test patient is ever used to fit a generator, an encoder, a scaler or a fairness threshold (thresholds are cross-fitted).
-* The Docker image is built by CI. It could not be built in the environment where the project was produced, because
-  Docker Hub was blocked by the network policy. Instead, the exact file set the Dockerfile copies was run in a clean virtualenv with
+* The Docker image is built and smoke-tested by GitHub Actions (all CI jobs green). It could not be built in the environment
+  where the project was produced, because Docker Hub was blocked by the network policy. Instead, the exact file set the Dockerfile copies was run in a clean virtualenv with
   only `requirements-api.txt`, and `/health` and `/predict` returned the expected responses.
 
 ## Repository layout

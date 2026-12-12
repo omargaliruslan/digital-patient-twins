@@ -54,9 +54,9 @@ Status: ✅ done and evidenced · ⚠️ done with a stated caveat · ❌ not do
 |---|---|---|---|
 | FastAPI /predict, /health, Pydantic validation | `src/api/main.py` | `tests/test_api.py` (16 tests incl. parametrised) | ✅ |
 | Clear disclaimer (variant-specific) | `DISCLAIMER` in every response and in 422 errors | test asserts it | ✅ |
-| Dockerfile | `Dockerfile` (slim, non-root, healthcheck) | built in CI; container file set verified locally in a clean venv | ⚠️ not built locally (Docker Hub blocked) |
+| Dockerfile | `Dockerfile` (slim, non-root, healthcheck) | built and smoke-tested by GitHub Actions (job `build` green) | ✅ |
 | ≥5 pytest tests | `tests/` - 24 tests | `pytest -q` → 24 passed | ✅ |
-| GitHub Actions (lint, test, build) | `.github/workflows/ci.yml` | runs after push | ⚠️ not yet run on GitHub (repository not pushed) |
+| GitHub Actions (lint, test, build) | `.github/workflows/ci.yml` | lint, test, build all green on GitHub | ✅ |
 | MLflow or DVC | `src/monitoring/tracking.py` (MLflow, sqlite) | `mlflow.db` runs for stages 2-4 | ✅ |
 | Drift simulation with PSI and KS | `src/monitoring/drift.py`, `stage4.py` | `reports/drift_report.md`, `s4_*.png` | ✅ |
 | Monitoring for population change (variant-specific) | real external hospitals + gradual drift | drift report | ✅ |
@@ -71,7 +71,7 @@ Status: ✅ done and evidenced · ⚠️ done with a stated caveat · ❌ not do
 ## Deliverables (Section 3)
 | Deliverable | Status |
 |---|---|
-| GitHub repository (notebooks, code, Dockerfile, requirements, tests, CI, README with run and rollback) | ⚠️ prepared locally; the author must push it |
+| GitHub repository (notebooks, code, Dockerfile, requirements, tests, CI, README with run and rollback) | ✅ https://github.com/omargaliruslan/digital-patient-twins (private; switch to public or add the instructor) |
 | Report PDF 6-8 pages | ✅ `reports/final_report.pdf` (8 pages) |
 | Model Card | ✅ |
 | Demo (live or ≤2-min video) | ⚠️ live-demo commands in the README; the video must be recorded by the author |
