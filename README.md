@@ -19,6 +19,7 @@ Student: **Omarğali Ruslan Erkinuly** · Instructor: Kaussylkhanova A.T.
 | Report (PDF, 8 pages, includes Stage 5 case study and 2030 essay) | `reports/final_report.pdf` |
 | Model Card (1 page) | `reports/model_card.pdf` |
 | Notebooks (executed, outputs from real runs) | `notebooks/01_…` to `04_…` |
+| Defence notebook for Google Colab (results + live VAE re-run + API demo, ~3 min) | `notebooks/colab_defense.ipynb` |
 | Source code | `src/` (data, preprocessing, clustering, generative, fairness, privacy, monitoring, api, evaluation) |
 | API + Dockerfile + tests + CI | `src/api/`, `Dockerfile`, `tests/`, `.github/workflows/ci.yml` |
 | Drift monitoring report | `reports/drift_report.md` |
