@@ -5,7 +5,8 @@ ENV PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1 DPT_MLFLOW=0
 WORKDIR /app
 
 COPY requirements-api.txt .
-RUN pip install --no-cache-dir -r requirements-api.txt
+# generous timeout/retries: slow or busy networks (e.g. Codespaces during setup)
+RUN pip install --no-cache-dir --default-timeout=120 --retries 10 -r requirements-api.txt
 
 # only what the service needs: code, config and the trained model bundle
 COPY src/__init__.py src/utils.py src/
