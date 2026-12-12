@@ -1,0 +1,49 @@
+# Central configuration. Every experiment reads from here so that results
+# in reports/ and results/ can be regenerated with `make all`.
+
+seeds: [0, 1, 2, 3, 4]          # >= 5 runs for every randomness-dependent result
+test_size: 0.30                 # stratified hold-out inside the development cohort
+val_size: 0.15                  # fraction of the TRAIN split used for generator validation
+
+data:
+  raw_dir: data/raw
+  dev_sites: [cleveland, hungarian]        # "our hospital" (model development)
+  external_sites: [switzerland, va]        # "a new hospital" (drift / external validation)
+
+features:
+  numeric: [age, trestbps, chol, thalach, oldpeak]
+  categorical: [sex, cp, fbs, restecg, exang, slope]
+  target: disease                           # 1 if angiographic num > 0
+  dropped: [ca, thal]                       # >50% missing outside Cleveland
+
+stage1:
+  k_range: [2, 3, 4, 5, 6, 7, 8]
+  n_bootstrap: 20
+  n_null: 20
+  tsne_perplexity: 30
+  umap_neighbors: 15
+
+stage2:
+  latent_dim: 4
+  hidden: 64
+  vae_epochs: 400
+  vae_lr: 0.002
+  betas: [0.1, 0.5, 1.0, 2.0, 4.0]
+  default_beta: 1.0
+  gan_epochs: 600
+  gan_lr: 0.0002
+  gan_noise_dim: 16
+  gan_n_critic: 5
+  gan_gp_lambda: 10.0
+  batch_size: 64
+
+stage3:
+  n_bootstrap: 1000
+  age_threshold: 55
+  ci: 0.95
+
+monitoring:
+  psi_bins: 10
+  psi_warn: 0.10
+  psi_alert: 0.25
+  ks_alpha: 0.01

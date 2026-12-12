@@ -1,0 +1,10 @@
+.git
+mlruns
+mlflow.db
+results
+reports
+notebooks
+data
+**/__pycache__
+.pytest_cache
+.ruff_cache

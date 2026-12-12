@@ -1,0 +1,8 @@
+{
+    "risk_probability": 0.9674,
+    "risk_band": "high",
+    "warnings": [],
+    "model_version": "1.0.0",
+    "disclaimer": "RESEARCH PROTOTYPE - NOT FOR CLINICAL USE. This score comes from a statistical model trained on 1980s data from two hospitals (Cleveland, Budapest; 69% male). It has not been clinically validated, is not a diagnosis and must not be used to make or change any medical decision. Anyone with chest pain or other symptoms should contact a doctor or emergency services.",
+    "timestamp": "2026-12-12T06:24:38+00:00"
+}

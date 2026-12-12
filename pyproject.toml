@@ -1,0 +1,16 @@
+[project]
+name = "digital-patient-twins"
+version = "1.0.0"
+description = "Can synthetic patients replace real ones? ML II final project (variant 4)"
+requires-python = ">=3.12"
+
+[tool.ruff]
+line-length = 130
+extend-exclude = ["notebooks", "mlruns"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+filterwarnings = ["ignore::DeprecationWarning", "ignore::FutureWarning"]

@@ -1,0 +1,238 @@
+{
+  "control": {
+    "false_alerts_per_run": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "warns_per_run": [
+      1,
+      1,
+      0,
+      1,
+      0
+    ],
+    "max_psi": [
+      0.12327339536926428,
+      0.2253218033396908,
+      0.0769192903354764,
+      0.11140829957218647,
+      0.08332246410794353
+    ]
+  },
+  "new hospital: switzerland": {
+    "n_alert": 7,
+    "n_warn": 2,
+    "max_psi": 0.8958681374194266,
+    "alerted_features": [
+      "age",
+      "chol",
+      "thalach",
+      "sex",
+      "cp",
+      "fbs",
+      "restecg"
+    ],
+    "performance": {
+      "auc": 0.7608695652173914,
+      "observed_prevalence": 0.9349593495934959,
+      "mean_predicted": 0.6038663387298584
+    }
+  },
+  "new hospital: va": {
+    "n_alert": 11,
+    "n_warn": 0,
+    "max_psi": 1.3370899549095485,
+    "alerted_features": [
+      "age",
+      "trestbps",
+      "chol",
+      "thalach",
+      "oldpeak",
+      "sex",
+      "cp",
+      "fbs",
+      "restecg",
+      "exang",
+      "slope"
+    ],
+    "performance": {
+      "auc": 0.7454954954954954,
+      "observed_prevalence": 0.7437185929648241,
+      "mean_predicted": 0.5806430578231812
+    }
+  },
+  "development (reference)": {
+    "performance_in_sample": {
+      "auc": 0.9030873888016746,
+      "observed_prevalence": 0.4110738255033557,
+      "mean_predicted": 0.41104188561439514
+    }
+  },
+  "ageing +8 years": {
+    "n_alert": 1,
+    "n_warn": 0,
+    "max_psi": 0.743981550676168,
+    "alerted_features": [
+      "age"
+    ]
+  },
+  "cholesterol in mmol/L (30%)": {
+    "n_alert": 1,
+    "n_warn": 0,
+    "max_psi": 0.4286273538571786,
+    "alerted_features": [
+      "chol"
+    ],
+    "rows_rejected_by_api_validation_frac": 0.25139664804469275
+  },
+  "gradual": [
+    {
+      "month": 1,
+      "va_share": 0.0,
+      "n_alert": 0,
+      "n_warn": 2,
+      "max_psi": 0.22157284670053495,
+      "psi_age": 0.06293448436245751,
+      "psi_sex": 0.006128249687496423,
+      "auc": 0.9551066217732884,
+      "observed_prevalence": 0.45,
+      "mean_predicted": 0.441686749458313
+    },
+    {
+      "month": 2,
+      "va_share": 0.09090909090909091,
+      "n_alert": 0,
+      "n_warn": 3,
+      "max_psi": 0.16529625142242205,
+      "psi_age": 0.07335288051976321,
+      "psi_sex": 0.16529625142242205,
+      "auc": 0.8994285714285715,
+      "observed_prevalence": 0.4166666666666667,
+      "mean_predicted": 0.43199384212493896
+    },
+    {
+      "month": 3,
+      "va_share": 0.18181818181818182,
+      "n_alert": 0,
+      "n_warn": 6,
+      "max_psi": 0.6107094980476506,
+      "psi_age": 0.1648361691990012,
+      "psi_sex": 0.011129112142540993,
+      "auc": 0.9299221357063404,
+      "observed_prevalence": 0.5166666666666667,
+      "mean_predicted": 0.5021851062774658
+    },
+    {
+      "month": 4,
+      "va_share": 0.2727272727272727,
+      "n_alert": 0,
+      "n_warn": 3,
+      "max_psi": 0.48355674566776174,
+      "psi_age": 0.48355674566776174,
+      "psi_sex": 0.05087303597986149,
+      "auc": 0.8451178451178452,
+      "observed_prevalence": 0.55,
+      "mean_predicted": 0.4943147897720337
+    },
+    {
+      "month": 5,
+      "va_share": 0.36363636363636365,
+      "n_alert": 0,
+      "n_warn": 5,
+      "max_psi": 0.29663964067477167,
+      "psi_age": 0.29663964067477167,
+      "psi_sex": 0.16529625142242205,
+      "auc": 0.8298109010011123,
+      "observed_prevalence": 0.5166666666666667,
+      "mean_predicted": 0.43213212490081787
+    },
+    {
+      "month": 6,
+      "va_share": 0.45454545454545453,
+      "n_alert": 0,
+      "n_warn": 9,
+      "max_psi": 0.3904869720237408,
+      "psi_age": 0.3904869720237408,
+      "psi_sex": 0.020867335397094556,
+      "auc": 0.8468571428571429,
+      "observed_prevalence": 0.5833333333333334,
+      "mean_predicted": 0.5119300484657288
+    },
+    {
+      "month": 7,
+      "va_share": 0.5454545454545454,
+      "n_alert": 2,
+      "n_warn": 7,
+      "max_psi": 0.3563988510133471,
+      "psi_age": 0.3563988510133471,
+      "psi_sex": 0.16529625142242205,
+      "auc": 0.765625,
+      "observed_prevalence": 0.5333333333333333,
+      "mean_predicted": 0.49342647194862366
+    },
+    {
+      "month": 8,
+      "va_share": 0.6363636363636364,
+      "n_alert": 5,
+      "n_warn": 4,
+      "max_psi": 1.005003465429339,
+      "psi_age": 0.7644336887935298,
+      "psi_sex": 0.26306727849761863,
+      "auc": 0.7395833333333334,
+      "observed_prevalence": 0.6,
+      "mean_predicted": 0.5486936569213867
+    },
+    {
+      "month": 9,
+      "va_share": 0.7272727272727273,
+      "n_alert": 8,
+      "n_warn": 3,
+      "max_psi": 0.7200867517929811,
+      "psi_age": 0.4464614893155542,
+      "psi_sex": 0.26306727849761863,
+      "auc": 0.7689345314505778,
+      "observed_prevalence": 0.6833333333333333,
+      "mean_predicted": 0.5454695820808411
+    },
+    {
+      "month": 10,
+      "va_share": 0.8181818181818182,
+      "n_alert": 7,
+      "n_warn": 4,
+      "max_psi": 0.6124036954049882,
+      "psi_age": 0.6124036954049882,
+      "psi_sex": 0.26306727849761863,
+      "auc": 0.7566137566137566,
+      "observed_prevalence": 0.7,
+      "mean_predicted": 0.5455870032310486
+    },
+    {
+      "month": 11,
+      "va_share": 0.9090909090909091,
+      "n_alert": 8,
+      "n_warn": 3,
+      "max_psi": 1.1476773853862556,
+      "psi_age": 0.6183661797029065,
+      "psi_sex": 0.4093439728106991,
+      "auc": 0.7522464698331194,
+      "observed_prevalence": 0.6833333333333333,
+      "mean_predicted": 0.5307058095932007
+    },
+    {
+      "month": 12,
+      "va_share": 1.0,
+      "n_alert": 11,
+      "n_warn": 0,
+      "max_psi": 2.6665048856261526,
+      "psi_age": 2.6665048856261526,
+      "psi_sex": 2.4785721798870126,
+      "auc": 0.6716141001855289,
+      "observed_prevalence": 0.8166666666666667,
+      "mean_predicted": 0.6074070334434509
+    }
+  ],
+  "gradual_first_alert_month": 7
+}

@@ -1,0 +1,13 @@
+{
+  "age": 61,
+  "sex": "male",
+  "chest_pain_type": "asymptomatic",
+  "resting_bp": 140,
+  "cholesterol": 260,
+  "fasting_blood_sugar_gt_120": false,
+  "resting_ecg": "lv_hypertrophy",
+  "max_heart_rate": 125,
+  "exercise_angina": true,
+  "st_depression": 2.2,
+  "st_slope": "flat"
+}

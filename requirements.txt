@@ -1,0 +1,15 @@
+# Full research environment (Python 3.12-3.13). Exact versions used for every number in the report.
+# PyTorch: on a machine without a GPU, the CPU wheel is smaller:
+#   pip install torch==2.15.0 --index-url https://download.pytorch.org/whl/cpu
+-r requirements-api.txt
+torch==2.15.0
+matplotlib==3.11.2
+seaborn==0.13.2
+umap-learn==0.6.0
+mlflow==3.18.1
+reportlab==5.0.1
+nbconvert==7.18.0
+nbformat
+ipykernel==7.4.0
+pillow
+-r requirements-dev.txt

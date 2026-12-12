@@ -1,0 +1,464 @@
+{
+  "eda": {
+    "n_rows": 596,
+    "by_site": {
+      "cleveland": 303,
+      "hungarian": 293
+    },
+    "prevalence": 0.4110738255033557,
+    "male_share": 0.7030201342281879,
+    "missing": {
+      "trestbps": 1,
+      "chol": 22,
+      "thalach": 1,
+      "fbs": 8,
+      "restecg": 1,
+      "exang": 1
+    },
+    "slope_unknown": 189,
+    "numeric_summary": {
+      "age": {
+        "count": 596.0,
+        "mean": 51.19,
+        "std": 9.08,
+        "min": 28.0,
+        "25%": 44.0,
+        "50%": 52.0,
+        "75%": 58.0,
+        "max": 77.0
+      },
+      "trestbps": {
+        "count": 595.0,
+        "mean": 132.17,
+        "std": 17.6,
+        "min": 92.0,
+        "25%": 120.0,
+        "50%": 130.0,
+        "75%": 140.0,
+        "max": 200.0
+      },
+      "chol": {
+        "count": 574.0,
+        "mean": 248.66,
+        "std": 59.78,
+        "min": 85.0,
+        "25%": 211.0,
+        "50%": 242.5,
+        "75%": 278.75,
+        "max": 603.0
+      },
+      "thalach": {
+        "count": 595.0,
+        "mean": 144.43,
+        "std": 23.81,
+        "min": 71.0,
+        "25%": 128.0,
+        "50%": 146.0,
+        "75%": 162.0,
+        "max": 202.0
+      },
+      "oldpeak": {
+        "count": 596.0,
+        "mean": 0.82,
+        "std": 1.07,
+        "min": 0.0,
+        "25%": 0.0,
+        "50%": 0.2,
+        "75%": 1.5,
+        "max": 6.2
+      }
+    },
+    "corr_with_target": {
+      "thalach": -0.336,
+      "fbs": 0.09,
+      "restecg": 0.132,
+      "trestbps": 0.133,
+      "chol": 0.146,
+      "age": 0.228,
+      "sex": 0.267,
+      "slope": 0.462,
+      "oldpeak": 0.486,
+      "cp": 0.497,
+      "exang": 0.504
+    }
+  },
+  "n_features_encoded": 22,
+  "k_table": [
+    {
+      "method": "kmeans",
+      "k": 2,
+      "silhouette": 0.1945,
+      "silhouette_sd": 0.0002,
+      "davies_bouldin": 1.9244,
+      "calinski_harabasz": 146.0547,
+      "inertia": 3086.25244140625,
+      "boot_ari_mean": 0.8576,
+      "boot_ari_sd": 0.0717
+    },
+    {
+      "method": "kmeans",
+      "k": 3,
+      "silhouette": 0.1352,
+      "silhouette_sd": 0.0011,
+      "davies_bouldin": 2.155,
+      "calinski_harabasz": 110.1007,
+      "inertia": 2803.91845703125,
+      "boot_ari_mean": 0.6438,
+      "boot_ari_sd": 0.1902
+    },
+    {
+      "method": "kmeans",
+      "k": 4,
+      "silhouette": 0.1245,
+      "silhouette_sd": 0.0018,
+      "davies_bouldin": 2.0157,
+      "calinski_harabasz": 94.8733,
+      "inertia": 2596.684814453125,
+      "boot_ari_mean": 0.5919,
+      "boot_ari_sd": 0.1521
+    },
+    {
+      "method": "kmeans",
+      "k": 5,
+      "silhouette": 0.1279,
+      "silhouette_sd": 0.0034,
+      "davies_bouldin": 1.8959,
+      "calinski_harabasz": 85.7706,
+      "inertia": 2432.82666015625,
+      "boot_ari_mean": 0.5285,
+      "boot_ari_sd": 0.0891
+    },
+    {
+      "method": "kmeans",
+      "k": 6,
+      "silhouette": 0.1212,
+      "silhouette_sd": 0.0035,
+      "davies_bouldin": 1.8599,
+      "calinski_harabasz": 79.0337,
+      "inertia": 2302.7705078125,
+      "boot_ari_mean": 0.5277,
+      "boot_ari_sd": 0.1126
+    },
+    {
+      "method": "kmeans",
+      "k": 7,
+      "silhouette": 0.1187,
+      "silhouette_sd": 0.0024,
+      "davies_bouldin": 1.8414,
+      "calinski_harabasz": 74.533,
+      "inertia": 2185.656494140625,
+      "boot_ari_mean": 0.477,
+      "boot_ari_sd": 0.0806
+    },
+    {
+      "method": "kmeans",
+      "k": 8,
+      "silhouette": 0.1197,
+      "silhouette_sd": 0.0034,
+      "davies_bouldin": 1.8028,
+      "calinski_harabasz": 70.3158,
+      "inertia": 2093.13037109375,
+      "boot_ari_mean": 0.4488,
+      "boot_ari_sd": 0.1107
+    },
+    {
+      "method": "ward",
+      "k": 2,
+      "silhouette": 0.2033,
+      "silhouette_sd": 0.0,
+      "davies_bouldin": 1.9245,
+      "calinski_harabasz": 124.276,
+      "inertia": 3179.830078125,
+      "boot_ari_mean": 0.4803,
+      "boot_ari_sd": 0.1784
+    },
+    {
+      "method": "ward",
+      "k": 3,
+      "silhouette": 0.0886,
+      "silhouette_sd": 0.0,
+      "davies_bouldin": 2.5608,
+      "calinski_harabasz": 91.2684,
+      "inertia": 2940.09326171875,
+      "boot_ari_mean": 0.3321,
+      "boot_ari_sd": 0.0571
+    },
+    {
+      "method": "ward",
+      "k": 4,
+      "silhouette": 0.0975,
+      "silhouette_sd": 0.0,
+      "davies_bouldin": 2.1205,
+      "calinski_harabasz": 75.099,
+      "inertia": 2785.16357421875,
+      "boot_ari_mean": 0.3279,
+      "boot_ari_sd": 0.0524
+    },
+    {
+      "method": "ward",
+      "k": 5,
+      "silhouette": 0.0904,
+      "silhouette_sd": 0.0,
+      "davies_bouldin": 1.9771,
+      "calinski_harabasz": 67.5214,
+      "inertia": 2639.064453125,
+      "boot_ari_mean": 0.346,
+      "boot_ari_sd": 0.053
+    },
+    {
+      "method": "ward",
+      "k": 6,
+      "silhouette": 0.0783,
+      "silhouette_sd": 0.0,
+      "davies_bouldin": 1.9291,
+      "calinski_harabasz": 62.9295,
+      "inertia": 2507.733154296875,
+      "boot_ari_mean": 0.3615,
+      "boot_ari_sd": 0.0699
+    },
+    {
+      "method": "ward",
+      "k": 7,
+      "silhouette": 0.084,
+      "silhouette_sd": 0.0,
+      "davies_bouldin": 1.9789,
+      "calinski_harabasz": 59.4389,
+      "inertia": 2394.976806640625,
+      "boot_ari_mean": 0.3483,
+      "boot_ari_sd": 0.049
+    },
+    {
+      "method": "ward",
+      "k": 8,
+      "silhouette": 0.088,
+      "silhouette_sd": 0.0,
+      "davies_bouldin": 1.937,
+      "calinski_harabasz": 56.0639,
+      "inertia": 2306.013671875,
+      "boot_ari_mean": 0.3674,
+      "boot_ari_sd": 0.0623
+    }
+  ],
+  "k_votes": {
+    "kmeans": {
+      "votes": {
+        "silhouette": 2,
+        "davies_bouldin": 8,
+        "calinski_harabasz": 2,
+        "bootstrap_ari": 2
+      },
+      "chosen_k": 2
+    },
+    "ward": {
+      "votes": {
+        "silhouette": 2,
+        "davies_bouldin": 2,
+        "calinski_harabasz": 2,
+        "bootstrap_ari": 2
+      },
+      "chosen_k": 2
+    }
+  },
+  "chosen_k": 2,
+  "kmeans_vs_ward_ari": 0.5021742964257082,
+  "bootstrap_ari": {
+    "kmeans": {
+      "mean": 0.8576161984867869,
+      "std": 0.07169500882483824,
+      "n": 20
+    },
+    "ward": {
+      "mean": 0.480302031620483,
+      "std": 0.17842506236239614,
+      "n": 20
+    },
+    "kmeans_values": [
+      0.8889,
+      0.8825,
+      0.9015,
+      0.8636,
+      0.7544,
+      0.9733,
+      0.9209,
+      0.8265,
+      0.8512,
+      0.7491,
+      0.9209,
+      0.9273,
+      0.9338,
+      0.8327,
+      0.8203,
+      0.8389,
+      0.8636,
+      0.7432,
+      0.9338,
+      0.726
+    ]
+  },
+  "bootstrap_ari_k_big": {
+    "k": 5,
+    "kmeans": {
+      "mean": 0.5284790422653891,
+      "std": 0.08913075728515099,
+      "n": 20
+    }
+  },
+  "dbscan": [
+    {
+      "eps_quantile": 0.5,
+      "eps": 1.766882300376892,
+      "n_clusters": 1,
+      "noise_frac": 0.20134228187919462
+    },
+    {
+      "eps_quantile": 0.75,
+      "eps": 2.011375308036804,
+      "n_clusters": 1,
+      "noise_frac": 0.07550335570469799
+    },
+    {
+      "eps_quantile": 0.9,
+      "eps": 2.2519606351852417,
+      "n_clusters": 1,
+      "noise_frac": 0.02348993288590604
+    },
+    {
+      "eps_quantile": 0.95,
+      "eps": 2.506963849067688,
+      "n_clusters": 1,
+      "noise_frac": 0.016778523489932886
+    }
+  ],
+  "profiles": [
+    {
+      "cluster": 0,
+      "n": 243,
+      "disease_rate": 0.695,
+      "disease_ci": [
+        0.6355572002294407,
+        0.7507643308307059
+      ],
+      "age": 56.967,
+      "male_%": 72.84,
+      "asymptomatic_cp_%": 68.313,
+      "exercise_angina_%": 59.091,
+      "oldpeak": 1.593,
+      "thalach": 128.186,
+      "chol": 262.072,
+      "trestbps": 139.702,
+      "slope_unknown_%": 8.23,
+      "hungary_%": 41.564
+    },
+    {
+      "cluster": 1,
+      "n": 353,
+      "disease_rate": 0.215,
+      "disease_ci": [
+        0.17485149661857577,
+        0.2603895513654684
+      ],
+      "age": 47.207,
+      "male_%": 68.555,
+      "asymptomatic_cp_%": 28.612,
+      "exercise_angina_%": 12.748,
+      "oldpeak": 0.284,
+      "thalach": 155.567,
+      "chol": 239.22,
+      "trestbps": 127.0,
+      "slope_unknown_%": 47.875,
+      "hungary_%": 54.391
+    }
+  ],
+  "profile_text": [
+    "Cluster 0: 243 patients, mean age 57, 73% men; 68% report 'asymptomatic' chest pain (the type most tied to disease here); 59% get chest pain on exercise; average max heart rate 128 bpm, ST depression 1.6 mm; angiographic disease in 70% (95% CI 64-75%), higher than the cohort average of 41%.",
+    "Cluster 1: 353 patients, mean age 47, 69% men; 29% report 'asymptomatic' chest pain (the type most tied to disease here); 13% get chest pain on exercise; average max heart rate 156 bpm, ST depression 0.3 mm; angiographic disease in 22% (95% CI 17-26%), lower than the cohort average of 41%."
+  ],
+  "cluster_vs_disease": {
+    "chi2": 135.09757168692408,
+    "p": 3.1433597633889476e-31,
+    "cramers_v": 0.4761026969028791
+  },
+  "cluster_vs_site": {
+    "chi2": 8.96867682743088,
+    "p": 0.002746474257962681,
+    "cramers_v": 0.12267076050251982
+  },
+  "without_slope": {
+    "ari_vs_full": 0.8574101470266926,
+    "disease_rate_by_cluster": {
+      "0": 0.221,
+      "1": 0.687
+    }
+  },
+  "pca_explained_variance": [
+    0.28999999165534973,
+    0.15379999577999115,
+    0.13899999856948853,
+    0.12240000069141388,
+    0.11180000007152557,
+    0.034699998795986176,
+    0.029200000688433647,
+    0.024700000882148743,
+    0.01940000057220459,
+    0.01679999940097332
+  ],
+  "trustworthiness": {
+    "pca": 0.8092448074733076,
+    "tsne": 0.9487386481221349,
+    "umap": 0.9282575770713745
+  },
+  "distance_spearman": {
+    "pca": 0.7627005194093422,
+    "tsne": 0.5793068676864035,
+    "umap": 0.504372824085884
+  },
+  "null_model": {
+    "real": {
+      "silhouette": {
+        "mean": 0.19447070062160493,
+        "std": 0.00023060290221790295,
+        "n": 5
+      },
+      "boot_ari": {
+        "mean": 0.8576161984867869,
+        "std": 0.07169500882483824,
+        "n": 20
+      },
+      "disease_chi2_p": 3.1433597633889476e-31
+    },
+    "permutation": {
+      "silhouette": {
+        "mean": 0.1254982765763998,
+        "std": 0.012476184430225157,
+        "n": 20
+      },
+      "boot_ari": {
+        "mean": 0.3459429579342418,
+        "std": 0.11008816623407437,
+        "n": 20
+      },
+      "disease_chi2_p": {
+        "mean": 0.4915096802353191,
+        "std": 0.3145309875625656,
+        "n": 20
+      }
+    },
+    "gaussian": {
+      "silhouette": {
+        "mean": 0.1633813556196222,
+        "std": 0.006505167757107551,
+        "n": 20
+      },
+      "boot_ari": {
+        "mean": 0.8749110476652003,
+        "std": 0.03903308584925029,
+        "n": 20
+      },
+      "disease_chi2_p": {
+        "mean": 0.5255098872089508,
+        "std": 0.28594107827109344,
+        "n": 20
+      }
+    }
+  }
+}
